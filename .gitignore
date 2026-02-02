@@ -1,0 +1,13 @@
+.build/
+Packages/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+.swiftpm/
+xcuserdata/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+.DS_Store
